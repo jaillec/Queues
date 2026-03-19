@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="top"
+    android:padding="24dp">
+
+    <!-- OBJET MESURÉ -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Objet mesuré :"
+        android:layout_marginTop="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerObjet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"/>
+
+    <!-- AJOUT D’UN NOUVEL OBJET -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ajouter un nouvel objet :"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/editNewObjet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Décrire le nouvel objet ici"
+        android:layout_marginTop="4dp"/>
+
+    <Button
+        android:id="@+id/btnAddObjet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ajouter"
+        android:layout_marginTop="8dp"/>
+
+    <!-- ESPACE POUR AÉRER AVANT LE BOUTON DÉMARRER -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="32dp" />
+
+    <!-- APPRÉCIATION (AFFICHÉE EN ENTIER) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Appréciation :"
+        android:layout_marginTop="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/radioAppreciation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/radioSuppr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Suppr" />
+
+        <RadioButton
+            android:id="@+id/radioMoyen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Moyen" />
+
+        <RadioButton
+            android:id="@+id/radioOK"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OK" />
+    </RadioGroup>
+
+    <!-- BOUTONS DE MESURE -->
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Démarrer"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Suite"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnEnd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fin"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Exit"
+        android:layout_marginTop="12dp" />
+
+    <!-- DERNIER LOG -->
+    <TextView
+        android:id="@+id/txtLastLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dernier événement : "
+        android:textSize="18sp"
+        android:paddingTop="24dp" />
+
+</LinearLayout>
